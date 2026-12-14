@@ -45,9 +45,18 @@ export const en = {
   'experience.easytrax.role': 'Software Engineer',
   'experience.easytrax.summary':
     'Easytrax World runs a GPS vehicle tracking platform: a device TCP parser and queue-based workers take in live telemetry from vehicles, and a REST API and dashboards serve it. I maintain and debug the whole platform, and I built or rebuilt these parts of it:',
+  'experience.customerWeb.title': 'Customer web app',
+  'experience.customerWeb.body':
+    "The web app Easytrax customers use to watch their fleet: a live map, trip history replay, geofences, fuel graphs and reports exported to PDF and Excel. I've been its main developer since December 2024; I moved it from Create React App to Vite and every map to Google's Advanced Markers.",
   'experience.dashboard.title': 'Admin dashboard',
   'experience.dashboard.body':
     "Rewrote the internal admin dashboard in React 19 and TypeScript, with JWT refresh and role-based access. It's live in production.",
+  'experience.android.title': 'Android app',
+  'experience.android.body':
+    'Added token refresh and a forced logout for revoked tokens to the customer Android app, fixed its most common crashes and removed the code left over from the old tracking server.',
+  'experience.platform.title': 'Platform backend',
+  'experience.platform.body':
+    'Fixes and features across the Django API, the Celery workers and the Node.js TCP parser: buffering split TCP frames and reading fuel sensors on Concox trackers, Redis and broker timeouts, and showing devices that report without a GPS fix as online.',
   'experience.trackRepair.title': 'GPS track repair',
   'experience.trackRepair.body':
     'A tool that finds gaps and GPS spikes in vehicle tracks, fills the gaps with OSRM road routes and writes the corrected tracks back to production.',
@@ -60,6 +69,9 @@ export const en = {
   'experience.installer.title': 'Field-installer app',
   'experience.installer.body':
     "A web app for the installers in the field, with a REST API that the admin dashboard also uses. It's covered by 54 unit tests.",
+  'experience.qa.title': 'Test automation',
+  'experience.qa.body':
+    'End-to-end tests for the platform: login, dashboard and password reset, written with page objects in Selenium and TestNG, then a start on moving them to Playwright.',
   'experience.operations.title': 'Servers and incidents',
   'experience.operations.body':
     'Linux and Docker server operations and production incident response. I test the APIs with Postman before each release.',
