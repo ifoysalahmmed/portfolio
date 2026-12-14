@@ -1,5 +1,6 @@
 import { Footer } from '@/components/Footer';
 import { Header } from '@/components/Header';
+import { Hero } from '@/features/hero/Hero';
 import { t } from '@/i18n/t';
 
 export const App = () => (
@@ -11,7 +12,9 @@ export const App = () => (
       {t('site.skip')}
     </a>
     <Header />
-    <main id="main" />
+    <main id="main">
+      <Hero />
+    </main>
     <Footer />
   </>
 );
