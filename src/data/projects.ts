@@ -1,5 +1,10 @@
-import crownArt from '@/assets/portfolio/crownart.png';
 import type { MessageKey } from '@/i18n/t';
+
+export interface Role {
+  id: string;
+  name: MessageKey;
+  can: MessageKey;
+}
 
 export interface Endpoint {
   method: 'GET' | 'POST';
@@ -16,7 +21,7 @@ interface ProjectBase {
 
 export interface AppProject extends ProjectBase {
   kind: 'app';
-  image: string;
+  roles: readonly Role[];
   live: string;
 }
 
@@ -80,7 +85,23 @@ export const projects: readonly Project[] = [
     summary: 'work.crownArt',
     stack: ['React', 'TanStack Query', 'Express', 'MongoDB', 'Stripe', 'JWT'],
     source: 'https://github.com/ifoysalahmmed/crown-art-client',
-    image: crownArt,
+    roles: [
+      {
+        id: 'student',
+        name: 'work.crownArt.student',
+        can: 'work.crownArt.studentCan',
+      },
+      {
+        id: 'instructor',
+        name: 'work.crownArt.instructor',
+        can: 'work.crownArt.instructorCan',
+      },
+      {
+        id: 'admin',
+        name: 'work.crownArt.admin',
+        can: 'work.crownArt.adminCan',
+      },
+    ],
     live: 'https://crown-art-client.web.app/',
   },
 ];

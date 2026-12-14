@@ -81,9 +81,17 @@ export const en = {
   'work.tourApi':
     'A modular REST API for booking tours. Bookings and payments run in MongoDB transactions. Users sign in with a password or Google, verify their email with a one-time code, pay through SSLCommerz and get PDF invoices by email.',
   'work.crownArt':
-    'An art class platform. Students find classes, sign in with Google and pay with Stripe to enroll; an admin approves or rejects new classes with feedback, and JWT role checks decide who can do what.',
+    'A full-stack art class platform: a React client on Firebase Hosting and an Express and MongoDB API, with Google sign-in and Stripe payments. JWT role checks give each kind of user their own dashboard.',
+  'work.crownArt.student': 'Student',
+  'work.crownArt.studentCan': 'Picks classes, pays with Stripe, enrolls',
+  'work.crownArt.instructor': 'Instructor',
+  'work.crownArt.instructorCan':
+    'Adds and edits classes, which wait for review',
+  'work.crownArt.admin': 'Admin',
+  'work.crownArt.adminCan':
+    'Approves or denies classes with feedback, assigns roles',
   'work.endpoints': 'Endpoints',
-  'work.screenshot': 'The {name} home page',
+  'work.roles': 'Roles',
   'work.live': 'Open live site',
   'work.source': 'Read the code',
 

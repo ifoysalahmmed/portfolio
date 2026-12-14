@@ -4,6 +4,7 @@ import { TechList } from '@/components/TechList';
 import type { Project } from '@/data/projects';
 import { t } from '@/i18n/t';
 import { EndpointPanel } from './EndpointPanel';
+import { RolesPanel } from './RolesPanel';
 
 interface ProjectRowProps {
   project: Project;
@@ -15,24 +16,7 @@ export const ProjectRow = ({ project }: ProjectRowProps) => (
     className="grid gap-6 lg:grid-cols-8 lg:gap-8"
   >
     {project.kind === 'app' ? (
-      <a
-        href={project.live}
-        target="_blank"
-        rel="noreferrer"
-        tabIndex={-1}
-        aria-hidden="true"
-        className="group block overflow-hidden rounded-xl ring-1 ring-snow/10 lg:col-span-5"
-      >
-        <img
-          src={project.image}
-          alt={t('work.screenshot', {
-            name: project.name,
-          })}
-          loading="lazy"
-          decoding="async"
-          className="aspect-video w-full object-cover object-top transition-transform duration-700 ease-dawn group-hover:scale-[1.03]"
-        />
-      </a>
+      <RolesPanel project={project} />
     ) : (
       <EndpointPanel project={project} />
     )}
