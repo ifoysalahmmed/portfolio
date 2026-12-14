@@ -28,10 +28,28 @@ export const jobs: readonly Job[] = [
     summary: 'experience.easytrax.summary',
     highlights: [
       {
+        id: 'customer-web-app',
+        title: 'experience.customerWeb.title',
+        body: 'experience.customerWeb.body',
+        stack: ['React', 'Redux', 'Vite', 'Google Maps', 'ApexCharts'],
+      },
+      {
         id: 'admin-dashboard',
         title: 'experience.dashboard.title',
         body: 'experience.dashboard.body',
         stack: ['React 19', 'TypeScript', 'TanStack Query', 'Zustand', 'Zod'],
+      },
+      {
+        id: 'android-app',
+        title: 'experience.android.title',
+        body: 'experience.android.body',
+        stack: ['Kotlin', 'Java', 'Google Maps', 'Firebase'],
+      },
+      {
+        id: 'platform',
+        title: 'experience.platform.title',
+        body: 'experience.platform.body',
+        stack: ['Python', 'Django', 'Celery', 'Redis', 'Node.js'],
       },
       {
         id: 'track-repair',
@@ -64,6 +82,12 @@ export const jobs: readonly Job[] = [
         title: 'experience.installer.title',
         body: 'experience.installer.body',
         stack: ['Bun', 'SQLite', 'React'],
+      },
+      {
+        id: 'qa-automation',
+        title: 'experience.qa.title',
+        body: 'experience.qa.body',
+        stack: ['Java', 'Selenium', 'Playwright', 'TestNG'],
       },
       {
         id: 'operations',
