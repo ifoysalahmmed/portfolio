@@ -1,5 +1,6 @@
 import { Footer } from '@/components/Footer';
 import { Header } from '@/components/Header';
+import { About } from '@/features/about/About';
 import { Hero } from '@/features/hero/Hero';
 import { t } from '@/i18n/t';
 
@@ -14,6 +15,7 @@ export const App = () => (
     <Header />
     <main id="main">
       <Hero />
+      <About />
     </main>
     <Footer />
   </>
