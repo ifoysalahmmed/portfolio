@@ -3,6 +3,7 @@ import { Header } from '@/components/Header';
 import { About } from '@/features/about/About';
 import { Experience } from '@/features/experience/Experience';
 import { Hero } from '@/features/hero/Hero';
+import { Work } from '@/features/work/Work';
 import { t } from '@/i18n/t';
 
 export const App = () => (
@@ -18,6 +19,7 @@ export const App = () => (
       <Hero />
       <About />
       <Experience />
+      <Work />
     </main>
     <Footer />
   </>
